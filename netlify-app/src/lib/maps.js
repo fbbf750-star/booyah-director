@@ -21,4 +21,4 @@ export function getMapImages() {
   return { ..._customMapImages };
 }
 
-export const MAP_IMAGES = MAP_IMAGES_DEFAULT;
+export const MAP_IMAGES = {};
